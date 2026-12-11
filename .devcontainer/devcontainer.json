@@ -1,0 +1,10 @@
+{
+  "name": "SmartCity Data Detective",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "python part_a_volume.py",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python"]
+    }
+  }
+}
